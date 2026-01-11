@@ -1,0 +1,3 @@
+- Put PDF files into `./pdfs`
+- Put TXT files into `./txt`
+- Run `python index_build.py` to build the vector index
