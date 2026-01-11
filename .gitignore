@@ -1,0 +1,23 @@
+#Python
+
+__pychche__/
+*.pyc
+*.pyo
+
+#Virtual environment
+.venv/
+venv/
+
+#OS
+.DS_Store
+Thumbs.db
+
+#Chroma / Vector DB
+storage/chroma/
+
+#Index artifacts
+storage/index_manifest.jsonl
+
+#Data files
+pdfs/*.pdf
+txt/*.txt
